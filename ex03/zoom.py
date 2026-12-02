@@ -21,9 +21,6 @@ import matplotlib.pyplot as plt
 # numpy is used for array checks and pixel manipulations.
 import numpy as np
 
-# ft_load is imported from load_image.py to load the source image.
-from load_image import ft_load
-
 
 def ft_zoom(array: np.ndarray) -> np.ndarray:
     """Convert an RGB image to grayscale and crop a square zoomed area.

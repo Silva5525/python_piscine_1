@@ -22,9 +22,6 @@ import matplotlib.pyplot as plt
 # numpy is used for array validation and array creation.
 import numpy as np
 
-# ft_load is imported from load_image.py to load the source image.
-from load_image import ft_load
-
 
 def to_greyscale(array: np.ndarray) -> np.ndarray:
     """Convert an RGB image to a 2D greyscale array.
